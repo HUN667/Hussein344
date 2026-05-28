@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rock paper scissors
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div class="game-container">  <p class="game-title">rock paper scissor</p>
+    <p class="game-subtitle">choose your move:</p>
+
+
+
+<div class="btns">
+<button class="move-btn" onclick="playerplay = 'rock';
+ compuerplay = computermove(); playerMoveRock(); updateScore();
+"><img src="./icons8-fist-100.png" alt="">
+<p class="choices">rock</p></button>
+
+
+
+<button class="move-btn"  onclick="playerplay = 'paper';
+ compuerplay = computermove(); playerMovePaper(); updateScore();"><img src="./icons8-so-so-100.png"><p class="choices">paper</p></button>
+
+
+
+<button class="move-btn"  onclick="playerplay = 'scissors';
+ compuerplay = computermove(); playerMoveScissors(); updateScore();">   <img src="./icons8-hand-scissors-100.png"><p class="choices">scissors</p></button>
+</div>
+
+
+<p class="js-result"></p>
+
+
+
+<p class="js-score"></p>
+<button class="reset-btn" onclick="resetScore();">reset score</button>
+
+
+
+
+</div>
+
+
+
+
+
+
+    <script src="main.js">
+console.log(result);
+    </script>
+</body>
+</html>
